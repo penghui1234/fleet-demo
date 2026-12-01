@@ -1,0 +1,25 @@
+{
+  "cars": [
+    {
+      "name": "falcon",
+      "class": "pro",
+      "top_speed_kmh": 32,
+      "accel_0_100_s": 2.8,
+      "grip": 0.95
+    },
+    {
+      "name": "hawk",
+      "class": "pro",
+      "top_speed_kmh": 305,
+      "accel_0_100_s": 3.1,
+      "grip": 0.92
+    },
+    {
+      "name": "viper",
+      "class": "club",
+      "top_speed_kmh": 260,
+      "accel_0_100_s": 4.5,
+      "grip": 0.88
+    }
+  ]
+}
