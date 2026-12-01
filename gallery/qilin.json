@@ -1,0 +1,17 @@
+{
+  "name": "qilin",
+  "title": "麒麟",
+  "livery": {
+    "primary": "#1B1F3B",
+    "secondary": "#D4AF37",
+    "pattern": "曜石深蓝底漆，鎏金云雷纹拉花自车头沿侧裙延伸至尾翼端板"
+  },
+  "aero_kit": "前分流器与双层前翼，车底文丘里地面效应通道，主动式 DRS 尾翼，尾部扩散器",
+  "params": {
+    "top_speed_kmh": 322,
+    "accel_0_100_s": 2.9,
+    "grip": 0.93
+  },
+  "designed_by": "fleet-designer",
+  "designed_at": "2026-12-01T21:20:00+08:00"
+}
