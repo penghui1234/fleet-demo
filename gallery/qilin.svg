@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <!-- 麒麟 qilin · 侧视剪影 · 主色 #1B1F3B 辅色 #D4AF37 -->
+  <rect x="0" y="170" width="400" height="2" fill="#000000" opacity="0.15"/>
+
+  <!-- 主动式 DRS 尾翼(辅色) -->
+  <rect x="352" y="80" width="7" height="42" fill="#D4AF37"/>
+  <rect x="330" y="72" width="56" height="10" rx="3" fill="#D4AF37"/>
+
+  <!-- 车身主体(主色) -->
+  <path d="M 18 148
+           C 26 132 48 124 78 121
+           L 118 118
+           C 132 117 140 100 162 91
+           C 186 81 216 80 238 88
+           C 258 95 268 108 292 113
+           L 338 118
+           C 362 121 374 130 372 141
+           C 371 148 366 150 358 150
+           L 18 150 Z"
+        fill="#1B1F3B"/>
+
+  <!-- 鎏金云雷纹拉花(辅色,沿车身侧面) -->
+  <path d="M 24 141
+           C 60 128 120 123 170 121
+           C 230 119 300 123 356 135
+           L 356 140
+           C 300 128 230 124 170 126
+           C 120 128 60 133 24 146 Z"
+        fill="#D4AF37"/>
+
+  <!-- 座舱盖 -->
+  <path d="M 168 92
+           C 188 84 214 83 232 90
+           C 224 98 190 100 172 98 Z"
+        fill="#0E1226"/>
+
+  <!-- 前翼(辅色) -->
+  <path d="M 12 150 L 52 150 L 56 158 L 14 158 Z" fill="#D4AF37"/>
+
+  <!-- 车轮 -->
+  <circle cx="110" cy="148" r="24" fill="#111111"/>
+  <circle cx="110" cy="148" r="11" fill="#D4AF37"/>
+  <circle cx="110" cy="148" r="4" fill="#1B1F3B"/>
+  <circle cx="296" cy="148" r="24" fill="#111111"/>
+  <circle cx="296" cy="148" r="11" fill="#D4AF37"/>
+  <circle cx="296" cy="148" r="4" fill="#1B1F3B"/>
+
+  <!-- 侧身徽记 -->
+  <circle cx="200" cy="136" r="12" fill="#D4AF37"/>
+  <text x="200" y="141" font-family="serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1B1F3B">麒</text>
+</svg>
