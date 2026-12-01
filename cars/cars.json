@@ -20,6 +20,13 @@
       "top_speed_kmh": 260,
       "accel_0_100_s": 4.5,
       "grip": 0.88
+    },
+    {
+      "name": "sparrow",
+      "class": "rookie",
+      "top_speed_kmh": 180,
+      "accel_0_100_s": 7.9,
+      "grip": 0.85
     }
   ]
 }
