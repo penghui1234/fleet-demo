@@ -17,7 +17,7 @@
     {
       "name": "viper",
       "class": "club",
-      "top_speed_kmh": 260,
+      "top_speed_kmh": 265,
       "accel_0_100_s": 4.5,
       "grip": 0.88
     },
