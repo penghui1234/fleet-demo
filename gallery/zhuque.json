@@ -1,0 +1,17 @@
+{
+  "name": "zhuque",
+  "title": "朱雀",
+  "livery": {
+    "primary": "#C8102E",
+    "secondary": "#FFB300",
+    "pattern": "朱砂红底漆,琥珀金火焰羽翼拉花自前翼端板掠过车侧,在尾翼处舒展为展翅凤羽"
+  },
+  "aero_kit": "一体式前翼配外洗端板,S 形进气道侧箱,阶梯式车底导流板,单柱式高置尾翼",
+  "params": {
+    "top_speed_kmh": 258,
+    "accel_0_100_s": 4.3,
+    "grip": 0.89
+  },
+  "designed_by": "fleet-designer",
+  "designed_at": "2026-12-01T22:00:00+08:00"
+}

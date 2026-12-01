@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <!-- 朱雀 zhuque · 侧视剪影 · 主色 #C8102E 辅色 #FFB300 -->
+  <rect x="0" y="170" width="400" height="2" fill="#000000" opacity="0.15"/>
+
+  <!-- 单柱式高置尾翼(辅色) -->
+  <rect x="350" y="84" width="8" height="38" fill="#FFB300"/>
+  <path d="M 328 78 L 388 78 L 384 88 L 330 88 Z" fill="#FFB300"/>
+  <!-- 尾翼凤羽端板拉花 -->
+  <path d="M 330 80 L 346 80 L 338 87 L 331 87 Z" fill="#C8102E"/>
+
+  <!-- 车身主体(主色) -->
+  <path d="M 16 148
+           C 24 134 46 126 76 122
+           L 116 119
+           C 130 118 138 102 160 93
+           C 184 83 214 82 236 90
+           C 256 97 266 110 290 114
+           L 336 119
+           C 360 122 372 131 370 141
+           C 369 148 364 150 356 150
+           L 16 150 Z"
+        fill="#C8102E"/>
+
+  <!-- 琥珀金火焰羽翼拉花(辅色,自车头向车尾舒展) -->
+  <path d="M 22 142
+           C 58 130 118 124 168 122
+           C 228 120 298 124 354 136
+           L 354 141
+           C 298 129 228 125 168 127
+           C 118 129 58 135 22 147 Z"
+        fill="#FFB300"/>
+  <!-- 火焰羽尖 -->
+  <path d="M 60 136 L 84 128 L 76 140 Z" fill="#FFB300"/>
+  <path d="M 96 132 L 122 125 L 112 138 Z" fill="#FFB300"/>
+
+  <!-- 座舱盖 -->
+  <path d="M 166 94
+           C 186 86 212 85 230 92
+           C 222 100 188 102 170 100 Z"
+        fill="#7A0C1E"/>
+
+  <!-- 一体式前翼(辅色) -->
+  <path d="M 10 150 L 50 150 L 54 158 L 12 158 Z" fill="#FFB300"/>
+  <rect x="8" y="144" width="6" height="10" fill="#FFB300"/>
+
+  <!-- 车轮 -->
+  <circle cx="108" cy="148" r="24" fill="#111111"/>
+  <circle cx="108" cy="148" r="11" fill="#FFB300"/>
+  <circle cx="108" cy="148" r="4" fill="#C8102E"/>
+  <circle cx="294" cy="148" r="24" fill="#111111"/>
+  <circle cx="294" cy="148" r="11" fill="#FFB300"/>
+  <circle cx="294" cy="148" r="4" fill="#C8102E"/>
+
+  <!-- 侧身徽记 -->
+  <circle cx="200" cy="136" r="12" fill="#FFB300"/>
+  <text x="200" y="141" font-family="serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#C8102E">雀</text>
+</svg>
