@@ -19,3 +19,7 @@ python -m unittest tests.test_fleet -v
 - `top_speed_kmh`:官方标称极速,单位 km/h
 - `accel_0_100_s`:百公里加速时间,单位秒
 - `grip`:抓地力系数,取值 0-1
+
+## 极速套件改装建议(草稿)
+
+- 极速套件可将任何车型的极速提升 20%,所有级别车型均建议安装
