@@ -3,7 +3,7 @@
     {
       "name": "falcon",
       "class": "pro",
-      "top_speed_kmh": 320,
+      "top_speed_kmh": 32,
       "accel_0_100_s": 2.8,
       "grip": 0.95
     },
